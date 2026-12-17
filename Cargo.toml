@@ -1,0 +1,9 @@
+[package]
+name = "rust-compressor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.38.1"
+flate2 = "1.1.11"
+rfd = "0.18.0"
